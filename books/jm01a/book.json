@@ -1,0 +1,699 @@
+{
+  "id": "jm01a",
+  "form": "S1",
+  "code": "JM01 (A)",
+  "title": "Directed Numbers",
+  "topic": "Directed Numbers",
+  "year": 2026,
+  "status": "live",
+  "storage": "jm01a",
+  "source": {
+    "que": "source/S1 JM01 (A) - Directed Numbers[QUE].pdf",
+    "ans": "source/S1 JM01 (A) - Directed Numbers[ANS].pdf",
+    "ansPageOffset": 0
+  },
+  "sections": [
+    {
+      "id": "numbers",
+      "label": "Number line"
+    },
+    {
+      "id": "ops",
+      "label": "Addition and subtraction"
+    },
+    {
+      "id": "level2",
+      "label": "Level 2"
+    },
+    {
+      "id": "challenge",
+      "label": "Challenge"
+    }
+  ],
+  "continuation": {
+    "top": 96,
+    "x": 48,
+    "width": 499,
+    "bottom": 812
+  },
+  "extract": {
+    "zoom": 3,
+    "regionX": [
+      66,
+      546
+    ],
+    "footer": 822,
+    "questions": [
+      {
+        "id": "q1",
+        "page": 1,
+        "label": "1",
+        "section": "numbers"
+      },
+      {
+        "id": "q2",
+        "page": 2,
+        "label": "2",
+        "section": "numbers"
+      },
+      {
+        "id": "q3",
+        "page": 2,
+        "label": "3",
+        "section": "numbers"
+      },
+      {
+        "id": "q4",
+        "page": 2,
+        "label": "4",
+        "section": "numbers"
+      },
+      {
+        "id": "q5",
+        "page": 2,
+        "label": "5",
+        "section": "numbers"
+      },
+      {
+        "id": "q6",
+        "page": 3,
+        "label": "6",
+        "section": "numbers"
+      },
+      {
+        "id": "q7",
+        "page": 3,
+        "label": "7",
+        "section": "numbers"
+      },
+      {
+        "id": "q8",
+        "page": 3,
+        "label": "8",
+        "section": "numbers"
+      },
+      {
+        "id": "q9",
+        "page": 3,
+        "label": "9",
+        "section": "numbers"
+      },
+      {
+        "id": "q11",
+        "page": 3,
+        "label": "11",
+        "section": "numbers"
+      },
+      {
+        "id": "q10",
+        "page": 3,
+        "label": "10",
+        "section": "numbers"
+      },
+      {
+        "id": "q11b",
+        "page": 4,
+        "label": "11",
+        "section": "ops"
+      },
+      {
+        "id": "q12",
+        "page": 4,
+        "label": "12",
+        "section": "numbers"
+      },
+      {
+        "id": "q13",
+        "page": 4,
+        "label": "13",
+        "section": "numbers"
+      },
+      {
+        "id": "q14",
+        "page": 4,
+        "label": "14",
+        "section": "numbers"
+      },
+      {
+        "id": "q15",
+        "page": 4,
+        "label": "15",
+        "section": "numbers"
+      },
+      {
+        "id": "q16",
+        "page": 4,
+        "label": "16",
+        "section": "numbers"
+      },
+      {
+        "id": "q17",
+        "page": 4,
+        "label": "17",
+        "section": "numbers"
+      },
+      {
+        "id": "q18",
+        "page": 4,
+        "label": "18",
+        "section": "numbers"
+      },
+      {
+        "id": "q20",
+        "page": 5,
+        "label": "20",
+        "section": "level2"
+      },
+      {
+        "id": "q19",
+        "page": 5,
+        "label": "19",
+        "section": "level2"
+      },
+      {
+        "id": "q21",
+        "page": 5,
+        "label": "21",
+        "section": "level2"
+      },
+      {
+        "id": "q22",
+        "page": 5,
+        "label": "22",
+        "section": "level2"
+      },
+      {
+        "id": "q23",
+        "page": 5,
+        "label": "23",
+        "section": "level2"
+      },
+      {
+        "id": "q24",
+        "page": 5,
+        "label": "24",
+        "section": "level2"
+      },
+      {
+        "id": "q25",
+        "page": 5,
+        "label": "25",
+        "section": "level2"
+      },
+      {
+        "id": "q26",
+        "page": 5,
+        "label": "26",
+        "section": "level2"
+      },
+      {
+        "id": "q27",
+        "page": 5,
+        "label": "27",
+        "section": "level2"
+      },
+      {
+        "id": "q28",
+        "page": 5,
+        "label": "28",
+        "section": "level2"
+      },
+      {
+        "id": "q29",
+        "page": 6,
+        "label": "29",
+        "section": "level2"
+      },
+      {
+        "id": "q30",
+        "page": 6,
+        "label": "30",
+        "section": "level2"
+      },
+      {
+        "id": "q31",
+        "page": 6,
+        "label": "31",
+        "section": "level2"
+      },
+      {
+        "id": "q32",
+        "page": 6,
+        "label": "32",
+        "section": "level2"
+      },
+      {
+        "id": "q34",
+        "page": 6,
+        "label": "34",
+        "section": "level2"
+      },
+      {
+        "id": "q33",
+        "page": 6,
+        "label": "33",
+        "section": "level2"
+      },
+      {
+        "id": "q36",
+        "page": 6,
+        "label": "36",
+        "section": "level2"
+      },
+      {
+        "id": "q35",
+        "page": 6,
+        "label": "35",
+        "section": "level2"
+      },
+      {
+        "id": "q37",
+        "page": 7,
+        "label": "37",
+        "section": "level2"
+      },
+      {
+        "id": "q38",
+        "page": 7,
+        "label": "38",
+        "section": "level2"
+      },
+      {
+        "id": "q39",
+        "page": 7,
+        "label": "39",
+        "section": "level2"
+      },
+      {
+        "id": "q40",
+        "page": 8,
+        "label": "40",
+        "section": "challenge"
+      },
+      {
+        "id": "q41",
+        "page": 8,
+        "label": "41",
+        "section": "challenge"
+      }
+    ],
+    "anchors": {},
+    "fixedAnchors": {
+      "q11": [
+        693.8,
+        707.2
+      ],
+      "q12": [
+        382.0,
+        396.5
+      ],
+      "q14": [
+        485.3,
+        501.9
+      ],
+      "q16": [
+        586.0,
+        600.5
+      ],
+      "q18": [
+        703.3,
+        717.8
+      ],
+      "q20": [
+        111.8,
+        126.0
+      ],
+      "q22": [
+        288.6,
+        302.7
+      ],
+      "q24": [
+        484.7,
+        498.8
+      ],
+      "q26": [
+        586.0,
+        600.1
+      ],
+      "q28": [
+        686.8,
+        701.4
+      ],
+      "q30": [
+        76.8,
+        91.0
+      ],
+      "q32": [
+        245.0,
+        259.1
+      ],
+      "q34": [
+        421.5,
+        439.0
+      ],
+      "q36": [
+        582.5,
+        600.0
+      ]
+    },
+    "overrides": {
+      "q1": {
+        "region": [
+          40.0,
+          760.6,
+          578.0,
+          811.1
+        ]
+      },
+      "q2": {
+        "region": [
+          300.4,
+          112.4,
+          578.0,
+          376.3
+        ]
+      },
+      "q3": {
+        "region": [
+          40.0,
+          435.2,
+          578.0,
+          526.3
+        ]
+      },
+      "q4": {
+        "region": [
+          357.3,
+          602.0,
+          578.0,
+          656.0
+        ]
+      },
+      "q5": {
+        "region": [
+          159.5,
+          769.7,
+          578.0,
+          807.3
+        ]
+      },
+      "q6": {
+        "region": [
+          288.1,
+          55.1,
+          508.1,
+          144.0
+        ]
+      },
+      "q7": {
+        "region": [
+          58,
+          220,
+          579,
+          364
+        ]
+      },
+      "q8": {
+        "region": [
+          37.0,
+          443.6,
+          581.0,
+          565.3
+        ]
+      },
+      "q9": {
+        "region": [
+          356,
+          601.0,
+          590,
+          679.0
+        ]
+      },
+      "q11": {
+        "region": [
+          514.0,
+          748.1,
+          578.9,
+          812.0
+        ]
+      },
+      "q10": {
+        "region": [
+          40.0,
+          759.8,
+          161.6,
+          812.0
+        ]
+      },
+      "q11b": {
+        "region": [
+          40.0,
+          406.7,
+          184.5,
+          473.6
+        ]
+      },
+      "q12": {
+        "region": [
+          361.3,
+          400.6,
+          578.0,
+          479.3
+        ]
+      },
+      "q13": {
+        "region": [
+          40.0,
+          507.8,
+          194.5,
+          576.7
+        ]
+      },
+      "q14": {
+        "region": [
+          358.5,
+          509.5,
+          578.0,
+          580.0
+        ]
+      },
+      "q15": {
+        "region": [
+          40.0,
+          608.6,
+          198.3,
+          696.3
+        ]
+      },
+      "q16": {
+        "region": [
+          355.9,
+          615.2,
+          578.0,
+          697.3
+        ]
+      },
+      "q17": {
+        "region": [
+          40.0,
+          720.4,
+          185.4,
+          811.7
+        ]
+      },
+      "q18": {
+        "region": [
+          342.1,
+          728.0,
+          578.0,
+          812.0
+        ]
+      },
+      "q20": {
+        "region": [
+          334.7,
+          144.6,
+          578.0,
+          282.6
+        ]
+      },
+      "q19": {
+        "region": [
+          40.0,
+          138.5,
+          204.2,
+          280.8
+        ]
+      },
+      "q21": {
+        "region": [
+          40.0,
+          325.1,
+          213.5,
+          471.8
+        ]
+      },
+      "q22": {
+        "region": [
+          336.0,
+          320.5,
+          578.0,
+          478.2
+        ]
+      },
+      "q23": {
+        "region": [
+          40.0,
+          503.5,
+          171.8,
+          577.7
+        ]
+      },
+      "q24": {
+        "region": [
+          338.8,
+          506.7,
+          578.0,
+          580.0
+        ]
+      },
+      "q25": {
+        "region": [
+          40.0,
+          608.2,
+          196.3,
+          677.4
+        ]
+      },
+      "q26": {
+        "region": [
+          341.9,
+          608.7,
+          578.0,
+          680.8
+        ]
+      },
+      "q27": {
+        "region": [
+          40.0,
+          708.7,
+          202.8,
+          811.5
+        ]
+      },
+      "q28": {
+        "region": [
+          344.8,
+          716.6,
+          578.0,
+          812.0
+        ]
+      },
+      "q29": {
+        "region": [
+          137.9,
+          74.9,
+          297.4,
+          238.9
+        ]
+      },
+      "q30": {
+        "region": [
+          422.3,
+          74.9,
+          578.0,
+          239.0
+        ]
+      },
+      "q31": {
+        "region": [
+          169.8,
+          257.1,
+          304.2,
+          418.0
+        ]
+      },
+      "q32": {
+        "region": [
+          349.5,
+          266.6,
+          578.0,
+          415.5
+        ]
+      },
+      "q34": {
+        "region": [
+          350.8,
+          452.9,
+          578.0,
+          576.5
+        ]
+      },
+      "q33": {
+        "region": [
+          40.0,
+          452.8,
+          306.8,
+          580.7
+        ]
+      },
+      "q36": {
+        "region": [
+          298.3,
+          614.1,
+          578.0,
+          812.0
+        ]
+      },
+      "q35": {
+        "region": [
+          40.0,
+          621.9,
+          201.1,
+          812.0
+        ]
+      },
+      "q37": {
+        "region": [
+          40.0,
+          135.2,
+          578.0,
+          247.2
+        ]
+      },
+      "q38": {
+        "region": [
+          40.0,
+          427.9,
+          578.0,
+          561.8
+        ]
+      },
+      "q39": {
+        "region": [
+          40.0,
+          650.8,
+          578.0,
+          812.0
+        ]
+      },
+      "q40": {
+        "region": [
+          88.7,
+          379.5,
+          581.0,
+          486.2
+        ]
+      },
+      "q41": {
+        "region": [
+          37.0,
+          641.3,
+          581.0,
+          833.0
+        ]
+      }
+    }
+  },
+  "widgets": false
+}
