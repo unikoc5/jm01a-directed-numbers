@@ -866,6 +866,8 @@ function split(plan, els, H) {
 function fit(page, q, qa) {
   const sol = SOLUTION_BY_ID[q.id];
   qa.classList.toggle("pack", !!sol.pack);
+  qa.classList.toggle("air", !!sol.air);
+  qa.classList.toggle("spread", !!sol.spread);
   const full = META[q.id].boxes.map((items, k) => ({ box: sol.boxes[k], items }));
   const parts = partColumns(page, q, full);
   if (parts) {
@@ -891,6 +893,26 @@ function fit(page, q, qa) {
   const inner = qa.querySelector(".qa-in");
   inner.style.width = `${W}px`;
   inner.style.setProperty("--k", k);
+  // One-line questions: the steps start under the question and open up a
+  // little, instead of sitting in a tight block at the top of the blank.
+  if (sol.spread && full.length === 1 && !full[0].box.bare) {
+    const box = renderPlan(inner, full, q.id)[0];
+    box.style.left = "0px";
+    box.style.top = "0px";
+    box.style.width = "max-content";
+    box.style.maxWidth = `${W}px`;
+    const lines = [...box.querySelectorAll(":scope > .ln")];
+    const used = lines.reduce((sum, ln) => sum + ln.offsetHeight, 0);
+    const wide = lines.some((ln) => ln.scrollWidth > ln.clientWidth + 3);
+    const gaps = Math.max(0, lines.length - 1);
+    const room = H - used;
+    if (lines.length > 1 && !wide && room >= 0) {
+      box.style.rowGap = `${Math.min(20, room / gaps)}px`;
+      placeCtl(qa, [box], q);
+      return;
+    }
+    qa.classList.remove("spread");
+  }
   const fractions = full.some((b) => b.items.some((e) => /\\[dt]?frac/.test(e.step.m ?? "")));
   const attempt = (tight) => {
     qa.classList.toggle("tight", tight);

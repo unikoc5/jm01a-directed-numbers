@@ -468,7 +468,7 @@ const UNDER = {
   "q29": [6, 85, 1],
   "q30": [301, 93, 1],
   "q31": [6, 262, 1],
-  "q32": [308, 261, 1],
+  "q32": [304, 261, 1],
   "q34": [305, 441, 1],
   "q33": [6, 440, 1],
   "q36": [297, 602, 1],
@@ -486,4 +486,5 @@ for (const s of SOLUTIONS) {
   s.ctlRows = 4;
   if (spec[2] && spec[2] < 1) s.ctlScale = spec[2];
   if (!s.boxes[0].bare) s.pack = true;
+  if (s.id === "q11b" || s.id === "q12" || s.id === "q13" || s.id === "q14" || s.id === "q15" || s.id === "q16" || s.id === "q17" || s.id === "q18" || s.id === "q20" || s.id === "q19" || s.id === "q21" || s.id === "q22" || s.id === "q23" || s.id === "q24" || s.id === "q25" || s.id === "q26" || s.id === "q27" || s.id === "q28" || s.id === "q29" || s.id === "q30" || s.id === "q31" || s.id === "q32" || s.id === "q34" || s.id === "q33" || s.id === "q36" || s.id === "q35") s.spread = true;
 }

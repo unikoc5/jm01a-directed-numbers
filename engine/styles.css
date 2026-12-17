@@ -458,6 +458,15 @@ body:not([data-mode="read"]) .ln.hid.next::after { content: "▸"; }
 .ctl.printed { right: auto; }
 .qa.pack .abox { padding-top: 1px; padding-bottom: 2px; }
 .qa.pack .ln { padding-top: 0; padding-bottom: 0.1em; }
+/* Steps sit in the blank under a one-line question, with a short gap between
+   them. The gap is capped in the viewer so two lines are not thrown apart. */
+body[data-book^="jm01"] .qa.spread .abox {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  box-sizing: border-box;
+}
 /* A little more room once a fraction is on the line. A few pixels, not a finger. */
 body[data-book="jm03a"] .qa.air .ln { padding-top: 0.06em; padding-bottom: 0.42em; }
 body[data-book="jm03a"] .qa.air .ln:has(.mfrac) { padding-bottom: 0.62em; }
