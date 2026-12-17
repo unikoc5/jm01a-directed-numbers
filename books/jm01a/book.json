@@ -695,5 +695,108 @@
       }
     }
   },
-  "widgets": false
+  "widgets": true,
+  "guides": [
+    {
+      "q": "q2",
+      "scene": "jm01a_guides:Q2",
+      "src": "media/guide-q2.mp4",
+      "poster": "media/guide-q2.jpg",
+      "stops": [
+        4.292,
+        9.375,
+        14.458
+      ]
+    },
+    {
+      "q": "q8",
+      "scene": "jm01a_guides:Q8",
+      "src": "media/guide-q8.mp4",
+      "poster": "media/guide-q8.jpg",
+      "stops": [
+        3.625,
+        6.75,
+        11.667
+      ]
+    },
+    {
+      "q": "q9",
+      "scene": "jm01a_guides:Q9",
+      "src": "media/guide-q9.mp4",
+      "poster": "media/guide-q9.jpg",
+      "stops": [
+        4.292
+      ]
+    },
+    {
+      "q": "q21",
+      "scene": "jm01a_guides:Q21",
+      "src": "media/guide-q21.mp4",
+      "poster": "media/guide-q21.jpg",
+      "stops": [
+        1.292,
+        5.458
+      ]
+    },
+    {
+      "q": "q27",
+      "scene": "jm01a_guides:Q27",
+      "src": "media/guide-q27.mp4",
+      "poster": "media/guide-q27.jpg",
+      "stops": [
+        1.292,
+        5.458
+      ]
+    },
+    {
+      "q": "q33",
+      "scene": "jm01a_guides:Q33",
+      "src": "media/guide-q33.mp4",
+      "poster": "media/guide-q33.jpg",
+      "stops": [
+        1.292,
+        5.458
+      ]
+    },
+    {
+      "q": "q35",
+      "scene": "jm01a_guides:Q35",
+      "src": "media/guide-q35.mp4",
+      "poster": "media/guide-q35.jpg",
+      "stops": [
+        1.292,
+        5.458
+      ]
+    },
+    {
+      "q": "q38",
+      "scene": "jm01a_guides:Q38",
+      "src": "media/guide-q38.mp4",
+      "poster": "media/guide-q38.jpg",
+      "stops": [
+        3.5
+      ]
+    },
+    {
+      "q": "q40",
+      "scene": "jm01a_guides:Q40",
+      "src": "media/guide-q40.mp4",
+      "poster": "media/guide-q40.jpg",
+      "stops": [
+        1.292,
+        8.875
+      ]
+    },
+    {
+      "q": "q41",
+      "scene": "jm01a_guides:Q41",
+      "src": "media/guide-q41.mp4",
+      "poster": "media/guide-q41.jpg",
+      "stops": [
+        3.542,
+        9.75,
+        18.667
+      ]
+    }
+  ]
 }
